@@ -1,7 +1,7 @@
 # AprendeJS
-[https://aprendejs.email](https://aprendejs.email)
+https://aprendejs.email
 
-Aprendé Javascript desde tu email con un contenido previamente preparado y curado, además al completar recibirás un certificado válido por lo aprendido. 
+*A*prendé Javascript desde tu email con un contenido previamente preparado y curado, además al completar recibirás un certificado válido por lo aprendido. 
 
  Hola, mi nombre es Denny Portillo.
 Cuando inicié en el mundo de Javascript, sentí que no sabía lo necesario para poder enseñar a otros a hacer código con este lenguaje. Pero es tiempo de compartir lo que sé.
@@ -16,7 +16,7 @@ Estos cursos siempre y siempre serán gratuitos y para todo público, tú correo
 
 ---
 
-- [Ver contenido del curso](/D3Portillo/aprendejs/wiki/Contenido)
+- [Contenido del curso](/D3Portillo/aprendejs/wiki/Contenido)
 - [FAQ](/D3Portillo/aprendejs/wiki/FAQ)
 
 ---
