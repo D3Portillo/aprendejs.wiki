@@ -22,5 +22,5 @@
 > En el discord de AprendeJS: https://discord.gg/7PyRZ6n
 
 ### ¿ Enviarán SPAM a mi correo ?
-> Nunca enviaré spam a tu email, la lista de contactos suscritos a este newsletter nunca será usado para otro fin que no sea para el uso de *AprendeJS*.
+> Nunca enviaré spam a tu email, la lista de contactos suscritos a este newsletter nunca será usado para otro fin que no sea para enviar el contenido de *AprendeJS*.
 
