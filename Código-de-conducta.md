@@ -1,5 +1,3 @@
-# Código de conducta
-
 Este documento hace énfasis en compartir una buena atmósfera para todos los participantes del proyecto AprendeJS. Muestra el comportamiento esperado por todos los participantes de este  proyecto, tanto creadores de contenido cómo personas siguiendo el track del curso e integrantes del server de Discord.
 
 El código de conducta muestra valores y acciones que por “sentido común” se deben respetar en AprendeJS, estas son:
