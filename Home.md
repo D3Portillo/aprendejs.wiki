@@ -1,6 +1,4 @@
-# AprendeJS
-
- *A*prendé Javascript desde tu email con un contenido previamente preparado y curado, además al completar recibirás un certificado válido por lo aprendido. https://aprendejs.email
+*A*prendé Javascript desde tu email con un contenido previamente preparado y curado, además al completar recibirás un certificado válido por lo aprendido. https://aprendejs.email
 
 ---
 
