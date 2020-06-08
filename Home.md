@@ -6,7 +6,7 @@
 
 Hola, gracias por ser parte de este movimiento : ) , mi objetivo es elaborar un path de aprendizaje para todos los interesados por este loco y bello lenguaje. He incluido contenido popular y necesitado en el mercado.
 
-Si gustas colaborar agregando más contenido a este track de aprendizaje de Javascript, enviame un email a a hello@d3portillo.me, ó deja caer el mensaje por el Server de Discord ( Hay más probabilidad que responda más rápido acá ), si aún no estás dentro del server, puedes unirte acá: https://discord.gg/7PyRZ6n
+Si gustas colaborar agregando más contenido a este track de aprendizaje de Javascript, enviame un email a **hello@d3portillo.me**, ó deja caer el mensaje por el Server de Discord ( Hay más probabilidad que responda más rápido acá ), si aún no estás dentro del server, puedes unirte acá: https://discord.gg/7PyRZ6n
 
 **Estoy dispuesto a colaborar con otra idea que tengas, evento, producto, en fín, en lo que gustes que pienses pueda servirte : ) .**
 
