@@ -37,7 +37,8 @@ A pesar que el curso llegará a su fin, hay un módulo opcional luego del fin de
 - TensorflowJS para pros
 - El proyecto que nunca terminarás
 
-> PD: En tú email caerá solo contenido sobre javascript al menos una vez a la semana, los emails del track del curso llevan un código similar a este: **A.JS1(Aprende.JS Capítulo 1)**.
+## Tener en cuenta qué
 
-> El certificado se otorga por el tiempo dedicado a la lectura y la realización de los ejercicios prácticos.
+- En tú email caerá solamente contenido sobre Javascript y al menos una vez a la semana. Los emails del track del curso llevan un código similar a este: **A.JS1(Aprende.JS Capítulo 1)**.<br/>
+- El certificado se otorgará por el tiempo dedicado a lectura y realización de los ejercicios del curso.
 
