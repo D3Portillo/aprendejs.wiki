@@ -1,4 +1,4 @@
-# Preguntas frecuentes
+## Las preguntas frecuentes
 
 ### ¿ Cúal es el objetivo de realizar los ejercios ?
 > Mi objetivo es que crees cosas web con ejemplos de la vida real de un desarrollador web, en este caso mi persona :  (
