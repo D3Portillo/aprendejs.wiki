@@ -24,4 +24,4 @@ Cómo **autor(*Denny Portillo*)** de esta idea y así mismo los estudiantes de A
 
 Se espera que el código de conducta se respete, si sabes de alguién que lo está irrespentando hazlo saber sin ninguna duda y con la mayor brevedad posible. Si un integrante de este movimiento irrespeta lo dictado en este documento será removido de la lista de estudiantes registrados dentro de AprendeJS, además si poseía el certificado de culminación del curso le será removido hasta resolver el inconveniente sucedido.
 
-Última modificación: Domingo 7 de Junio del 2020
+*Última modificación: Domingo 7 de Junio del 2020*
