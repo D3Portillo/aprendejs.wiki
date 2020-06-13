@@ -41,7 +41,7 @@ A pesar que el curso llegará a su fin, hay un módulo opcional luego del fin de
 - Nunca podrás odiar a VueJS
 - El proyecto que nunca terminarás
 
-## Tener en cuenta qué
+## Tener en cuenta que
 
 - En tú email caerá solamente contenido sobre Javascript y al menos una vez a la semana. Los emails del track del curso llevan un código similar a este: **A.JS1(Aprende.JS Capítulo 1)**.<br/>
 - El certificado se otorgará por el tiempo dedicado a lectura y realización de los ejercicios del curso.
